@@ -7,6 +7,8 @@
 :root {
     --fuente-base: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     --sombra-texto: 2px 2px 5px black;
+    --fondo-gris-transparente: rgba(245, 245, 245, 0.351);
+    --fondo-footer: rgba(43, 42, 42, 0.942);
 }
 
 header {
@@ -50,9 +52,11 @@ a {
     height: 50px;
     width: 50px;
     cursor: pointer;
+    border: none;
+    outline: none;
 }
 
-.login, .cart {
+.login, .cart, .menu-button {
     border: none;
     outline: none;
     background-color: transparent;
@@ -152,6 +156,23 @@ a {
     }
     .hero-content h2 {
         font-size: 15px;
+    }
+}
+
+@media (max-width: 426px) {
+    .login, .cart, .menu-button {
+        width: 30px;
+    }
+}
+
+@media (max-width: 426px) {
+    .menu {
+        width: 35px;
+        height: auto;
+    }
+    .profile-image {
+        width: 35px;
+        height: auto;
     }
 }
 
@@ -357,7 +378,7 @@ a {
     top: 50%;
     left: 100px;
     transform: translate(0,-50%);
-    background-color: rgba(245, 245, 245, 0.351);
+    background-color: var(--fondo-gris-transparente);
     border-radius: 20px;
 }
 
@@ -647,7 +668,7 @@ a {
 }
 
 #btn-contact {
-    background-color: rgba(43, 42, 42, 0.942);
+    background-color: var(--fondo-footer);
     padding: 50px;
     display: flex;
     justify-content: space-around;
@@ -675,7 +696,7 @@ a {
 
 #subscribe-container {
     color: white;
-    background-color: rgba(43, 42, 42, 0.942);
+    background-color: var(--fondo-footer);
     font-family: var(--fuente-base);
     display: flex;
     flex-direction: column;
@@ -742,7 +763,7 @@ a {
 }
 
 footer {
-    background-color: rgba(43, 42, 42, 0.942);
+    background-color: var(--fondo-footer);
     display: flex;
     padding: 50px;
     justify-content: space-around;
